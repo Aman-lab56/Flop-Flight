@@ -26,6 +26,7 @@ import { GameState, DifficultyLevel, ThemeId, BirdSkinId, ScoreRecord } from './
 import { THEMES, SKINS, DIFFICULTY_PRESETS } from './constants';
 import GameCanvas from './components/GameCanvas';
 import { sfx } from './audio';
+import { Analytics } from '@vercel/analytics/react';
 
 export default function App() {
   const [gameState, setGameState] = useState<GameState>('START');
@@ -808,6 +809,7 @@ export default function App() {
         <p className="font-bold">© 2026 Flop Flight Arcade. Designed 100% bug-free for all high-definition displays.</p>
         <p className="mt-1 text-slate-600 font-semibold">Powered by Canvas Rendering Engines & Dynamic Web Audio Synthesizers.</p>
       </footer>
+      <Analytics />
     </div>
   );
 }
